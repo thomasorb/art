@@ -1,6 +1,6 @@
 # art
 
-You will find here offical SITELLE logos and other less official arts you may use in your presentations.
+You will find here offical SITELLE/THÉSÉE logos and other less official arts you may use in your presentations.
 
 ## external links 
 
